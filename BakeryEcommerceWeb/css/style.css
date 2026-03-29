@@ -1,0 +1,154 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 29 Mar 2026, 10:49:21 am
+    Author     : User
+*/
+
+/* style.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', 'Poppins', sans-serif;
+    background: #F8F9F0;
+    color: #1F2F1A;
+    line-height: 1.6;
+    padding: 20px;
+}
+h1, h2, h3 {
+    color: #3E7B27;
+    margin-bottom: 20px;
+}
+a {
+    color: #3E7B27;
+    text-decoration: none;
+}
+a:hover {
+    color: #5A9E4E;
+    text-decoration: underline;
+}
+button, .btn {
+    background: #5A9E4E;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+button:hover {
+    background: #2C5E1A;
+}
+input, select {
+    padding: 8px 12px;
+    border: 1px solid #C9E0B0;
+    border-radius: 20px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+}
+/* Top Table (id,name,category .etc) */
+th {
+    background: #f2f2f2;
+    color: black;
+    padding: 12px;
+    text-align: left;
+}
+td {
+    padding: 12px;
+    border-bottom: 1px solid #E9F0DF;
+}
+.alert {
+    background: #E8F5E9;
+    border-left: 4px solid #5A9E4E;
+    padding: 12px 20px;
+    border-radius: 8px;
+}
+.header {
+    background: #3E7B27;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    
+/* Auth Pages (Login & Register) */
+.auth-card {
+        background: white;
+        border-radius: 16px;   
+        box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        padding: 30px 40px;
+        width: 100%;
+        max-width: 450px;
+        border-top: 4px solid #5A9E4E;  
+    }
+    .auth-card h2 {
+        color: #3E7B27;
+        margin-bottom: 20px;
+        font-weight: 600;
+        text-align: center;
+    }
+    .auth-card label {
+        display: block;
+        margin-bottom: 5px;
+        color: #3E7B27;
+        font-weight: 500;
+    }
+    .auth-card input, .auth-card select {
+        width: 100%;
+        padding: 10px 12px;
+        margin-bottom: 15px;
+        border: 1px solid #C9E0B0;
+        border-radius: 8px;     
+        font-size: 14px;
+        background: white;
+        transition: border-color 0.2s;
+    }
+    .auth-card input:focus, .auth-card select:focus {
+        outline: none;
+        border-color: #5A9E4E;
+        box-shadow: 0 0 0 2px rgba(90,158,78,0.2);
+    }
+    .auth-card button {
+        width: 100%;
+        background: #5A9E4E;
+        color: white;
+        border: none;
+        padding: 10px;
+        border-radius: 30px;    
+        font-size: 16px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: background 0.2s;
+        margin-top: 5px;
+    }
+    .auth-card button:hover {
+        background: #2C5E1A;
+    }
+    .auth-card .switch {
+        margin-top: 20px;
+        text-align: center;
+        font-size: 0.9rem;
+    }
+    .auth-card .switch a {
+        color: #5A9E4E;
+        text-decoration: none;
+    }
+    .auth-card .switch a:hover {
+        text-decoration: underline;
+    }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+}
